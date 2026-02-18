@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pinterest Style Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <h2>Photo Gallery</h2>
+    <input type="text" id="search" placeholder="Search ideas" />
+  </header>
+
+  <!-- FILTERS -->
+  <div class="filters">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="nature">Nature</button>
+    <button data-filter="city">City</button>
+    <button data-filter="people">People</button>
+  </div>
+
+  <!-- GALLERY -->
+  <main class="gallery" id="gallery"></main>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">Loading more ideas…</div>
+  <div id="sentinel"></div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <span class="close">&times;</span>
+    <img id="modalImg" />
+    <p id="modalCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
